@@ -1,0 +1,29 @@
+create database shopping;
+use shopping;
+create table shop_details(
+Shop_code int not null primary key,
+Shop_name varchar(50)not null,
+Product_name varchar(50)not null,
+Price float not null,
+check(Price >= 1)
+);
+
+desc shop_details;
+
+insert into shop_details values
+(101,'Jio mart','Rice',57.00),
+(102,'Dmart','Oil',120.00),
+(103,'A_one','Ghee',320.00),
+(104,'Fresh mart','Soap',33.00),
+(105,'Sparr mart','Detergent',90.00);
+
+select*from shop_details;
+
+expected output:
+
+Shop_code     Shop_name     Product_name      Price     
+  101         Jio mart          Rice          57.00
+  102          Dmart            Oil          120.00
+  103          A_one            Ghee         320.00
+  104         Fresh mart       Soap           33.00
+  105         Sparr mart     Detergent        90.00
